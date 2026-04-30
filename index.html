@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Транспортний Автопарк (ООП)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Система управління автопарком</h1>
+
+        <section class="form-section">
+            <form id="vehicle-form">
+                <select id="type" required>
+                    <option value="" disabled selected>Оберіть тип</option>
+                    <option value="car">Легкове авто</option>
+                    <option value="truck">Вантажівка</option>
+                    <option value="moto">Мотоцикл</option>
+                </select>
+                <input type="text" id="brand" placeholder="Бренд" required>
+                <input type="text" id="model" placeholder="Модель" required>
+                <input type="number" id="year" placeholder="Рік" required>
+                <input type="number" id="mileage" placeholder="Пробіг (км)" required>
+                
+                <div id="extra-fields"></div>
+
+                <button type="submit">Додати в автопарк</button>
+            </form>
+        </section>
+
+        <section id="stats" class="stats-box">
+            <h3>Статистика автопарку</h3>
+            <p>Загальна кількість: <span id="total-count">0</span></p>
+            <p>Середній пробіг: <span id="avg-mileage">0</span> км</p>
+        </section>
+
+        <section id="fleet-list" class="grid-container"></section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
